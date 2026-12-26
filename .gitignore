@@ -1,0 +1,29 @@
+# Carpetas de compilación (CMake / CLion)
+cmake-build-*/
+build/
+
+# Configuración local del IDE
+.idea/
+
+# Binarios y archivos objeto
+*.exe
+*.o
+*.obj
+*.out
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+#librerias
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+*.exp
+*.ilk
+*.pdb
+
+zlib/
+DPP/

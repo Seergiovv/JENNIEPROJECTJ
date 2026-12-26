@@ -1,0 +1,19 @@
+{"colecciones": [
+    {
+      "tipo": "grupo",
+      "grupo": "BLACKPINK",
+      "categoria": "DISCOGRAPHY",
+      "era": "THE ALBUM",
+      "version": "THE ALBUM",
+      "special_image": "https://imglink.cc/cdn/iOoAOZlgAd.png",
+      "idols": ["Jennie", "Jisoo", "Lisa", "Rosé"]
+    },
+    {
+      "tipo": "grupo",
+      "grupo": "BLACKPINK",
+      "categoria": "DISCOGRAPHY",
+      "era": "DEADLINE",
+      "version": "DEADLINE",
+      "special_image": "https://imglink.cc/cdn/xNGHxEhHSw.png",
+      "idols": ["Jennie", "Jisoo", "Lisa", "Rosé"]
+    }]}
